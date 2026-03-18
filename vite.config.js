@@ -1,8 +1,8 @@
-import { resolve } from 'node:path';
+import { fileURLToPath, URL } from 'node:url';
 import { defineConfig } from 'vite';
 
 export default defineConfig({
-  root: resolve(__dirname),
+  root: fileURLToPath(new URL('.', import.meta.url)),
   appType: 'spa',
   server: {
     host: true,
